@@ -35,6 +35,13 @@ include = ["starter_example*"]
 "share/openhop/plugins/starter.example/ui/js" = ["ui/js/*.js"]
 "share/openhop/plugins/starter.example/ui/fonts" = ["ui/fonts/*.ttf", "ui/fonts/OFL.txt"]
 
+# Read by scripts/catalogue_entry.py for the openHop plugin catalogue entry.
+[tool.openhop-starter]
+repository = "zfouts/openhop-plugin-starter"
+category = "utility"
+tags = ["example", "starter"]
+logo = "ui/icon.png"
+
 [tool.pytest.ini_options]
 addopts = "-q"
 testpaths = ["tests"]
