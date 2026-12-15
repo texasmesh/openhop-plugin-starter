@@ -104,3 +104,9 @@ data** (services table, with the attribution text as given); **Software** (a tab
 (collapsed, one per bundled item); **Acknowledgements**; **Disclaimer**; **SBOM** ("CycloneDX
 1.5, N components", a "Download SBOM for this version" link to `sbom.url`, opening in a new
 tab). A missing or broken about.json shows "About information isn't available in this build."
+
+The About tables are sortable when the page loads `ui/js/sortable.js` before `about.js`
+(`makeSortable`; plain tables otherwise). Use the same helper for the plugin's own tables:
+`makeSortable(table, key)` after each build, `data-sort="text|num|date|none"` on headers,
+`data-v` on cells whose text isn't the sort value, `data-sort-with-prev` on detail rows.
+Keep `sortable.js` and `about.js` identical across plugins; change them everywhere or nowhere.

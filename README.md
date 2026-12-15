@@ -114,3 +114,4 @@ Every push to `main` also refreshes a rolling pre-release named `edge`, built wi
 ## License
 
 MIT. See [LICENSE](LICENSE).
+Licenses and attribution, outside services and what leaves the repeater: [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
