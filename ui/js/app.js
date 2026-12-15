@@ -1,6 +1,6 @@
 'use strict';
 /* Starter page, part 2: state, cards and polling. Uses the helpers in api.js.
- * Four cards: Service (what runtime.json says), Try it (a _cmd round trip), Settings (config.json)
+ * Four cards (then the About sections): Service (what runtime.json says), Try it (a _cmd round trip), Settings (config.json)
  * and Repeater (openHop's own API, to show a plugin page can call it too). */
 
 const POLL_MS = 2000, FAST_MS = 500, STATS_MS = 10000, STALE_S = 20, CMD_WAIT_MS = 15000;
@@ -172,7 +172,7 @@ function boot() {
   cmdCtx.now = repeaterNow;
   cmdCtx.isProcessed = (id) => !!(rt && isObj(rt.mailbox) && (isObj(rt.mailbox.results) && isObj(rt.mailbox.results[id]) || Array.isArray(rt.mailbox.processed) && rt.mailbox.processed.includes(id)));
   cmdCtx.refresh = refreshRuntime;
-  els.service = h('div'); els.stats = h('div');
+  els.service = h('div'); els.stats = h('div'); els.about = h('div', { class: 'about-root', id: 'about' });
   els.ping = h('button', { type: 'button', class: 'primary', on: { click: ping } });
   els.pingHint = h('p', { class: 'hint' }); els.pingOut = h('p', { role: 'status' });
   const mark = () => { dirty = true; };
@@ -190,7 +190,9 @@ function boot() {
     panel('Service', 'What the running service reports.', els.service),
     panel('Try it', 'Send the service a command and wait for its answer.', h('div', { class: 'actions' }, els.ping), els.pingHint, els.pingOut),
     panel('Settings', 'Saved to the plugin’s config; unrelated settings are left alone.', form),
-    panel('Repeater', 'Read from openHop’s own API (GET /api/stats).', els.stats));
+    panel('Repeater', 'Read from openHop’s own API (GET /api/stats).', els.stats),
+    els.about);
+  renderAbout(els.about);
   render();
   poll();
 }
