@@ -73,14 +73,18 @@ scripts/
   set_version.py           stamp one version into pyproject, manifest and __version__
   catalogue_entry.py       print the catalogue entry for a built wheel
   check_wheel_ui.py        fail if a ui/ file is missing from the wheel
+  check_site_docs.py       check docs/site.json, the docs a docs site publishes
 .github/workflows/         build-wheel.yml: lint, test, build, publish
-docs/                      GUIDE.md, CATALOGUE.md, CONTRACT.md
+docs/                      USING.md and site.json (the published user docs); GUIDE.md,
+                           CATALOGUE.md, CONTRACT.md, SITE.md (developer notes, unpublished)
 CHANGELOG.md               release notes; CI reads the section for the tagged version
 ```
 
 `docs/CONTRACT.md` describes the example's config, command and runtime shapes. After you rename, it is yours to edit or delete. `scripts/rename.py` can be deleted too.
 
 After renaming, also: write your own description in `openhop-plugin.json`, replace `ui/icon.png`, and set `category` and `tags` in the `[tool.openhop-starter]` table of `pyproject.toml`.
+
+Write your user docs in `docs/USING.md`, and list any other user-facing pages in `docs/site.json`. A docs site such as [openbot.party](https://openbot.party/plugins/) publishes exactly those pages, at the commit your catalogue entry pins. [docs/SITE.md](docs/SITE.md) has the format and the Markdown rules.
 
 ## Releasing
 
@@ -110,6 +114,7 @@ Every push to `main` also refreshes a rolling pre-release named `edge`, built wi
 - [docs/GUIDE.md](docs/GUIDE.md): openHop plugin facts, and where the starter handles each.
 - [docs/CATALOGUE.md](docs/CATALOGUE.md): listing your plugin in a catalogue.
 - [docs/CONTRACT.md](docs/CONTRACT.md): the example plugin's config, commands and runtime file.
+- [docs/SITE.md](docs/SITE.md): publishing your user docs as a wiki with `docs/site.json`.
 
 ## License
 
