@@ -11,7 +11,7 @@ The shared shapes every part of the template builds against. Change them here fi
 | `openhop-starter-example-plugin` | distribution name (pyproject `name`, wheel `openhop_starter_example_plugin-*.whl`) | PEP 508 name |
 | `openhop-starter-example` | console script (manifest `runtime.entrypoint`) | `^[a-z0-9][a-z0-9-]*$` |
 | `Starter Example` | display name (manifest `name`, page title) | free text, ≤ 40 chars |
-| `zfouts/openhop-plugin-starter` | GitHub `owner/repo` | `owner/repo` |
+| `texasmesh/openhop-plugin-starter` | GitHub `owner/repo` | `owner/repo` |
 
 Nothing else in the repo may contain these strings except where it means them.
 

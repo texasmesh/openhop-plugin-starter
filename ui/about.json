@@ -3,7 +3,7 @@
   "name": "Starter Example",
   "id": "starter.example",
   "version": "0.1.0",
-  "repository": "zfouts/openhop-plugin-starter",
+  "repository": "texasmesh/openhop-plugin-starter",
   "summary": "Starter Example is the example plugin of openhop-plugin-starter, a template for openHop Repeater plugins. Its page has a Ping the service button and a greeting setting; the service reads its config, answers the ping and reports its status. It talks to nothing outside this repeater.",
   "copyright": "Copyright (c) 2026 openhop-plugin-starter contributors",
   "license": {
@@ -13,19 +13,19 @@
   "links": [
     {
       "label": "Source code",
-      "url": "https://github.com/zfouts/openhop-plugin-starter"
+      "url": "https://github.com/texasmesh/openhop-plugin-starter"
     },
     {
       "label": "Releases",
-      "url": "https://github.com/zfouts/openhop-plugin-starter/releases"
+      "url": "https://github.com/texasmesh/openhop-plugin-starter/releases"
     },
     {
       "label": "Changelog",
-      "url": "https://github.com/zfouts/openhop-plugin-starter/blob/main/CHANGELOG.md"
+      "url": "https://github.com/texasmesh/openhop-plugin-starter/blob/main/CHANGELOG.md"
     },
     {
       "label": "Report an issue",
-      "url": "https://github.com/zfouts/openhop-plugin-starter/issues"
+      "url": "https://github.com/texasmesh/openhop-plugin-starter/issues"
     }
   ],
   "services": [],
@@ -54,7 +54,7 @@
       "name": "Starter Example icon",
       "version": "",
       "license": "MIT",
-      "url": "https://github.com/zfouts/openhop-plugin-starter/blob/main/ui/icon.png",
+      "url": "https://github.com/texasmesh/openhop-plugin-starter/blob/main/ui/icon.png",
       "kind": "artwork",
       "notes": "ui/icon.png. The template's placeholder icon (a plug); part of this project, under its license. Replace it with your own."
     }
@@ -75,6 +75,6 @@
   "sbom": {
     "format": "CycloneDX 1.5",
     "components": 2,
-    "url": "https://github.com/zfouts/openhop-plugin-starter/releases/download/v0.1.0/sbom.cdx.json"
+    "url": "https://github.com/texasmesh/openhop-plugin-starter/releases/download/v0.1.0/sbom.cdx.json"
   }
 }

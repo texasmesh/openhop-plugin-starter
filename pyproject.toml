@@ -16,7 +16,7 @@ dependencies = []
 dev = ["pytest>=8.2.0", "pytest-asyncio>=0.23.0", "ruff>=0.6.0", "build>=1.2"]
 
 [project.urls]
-Homepage = "https://github.com/zfouts/openhop-plugin-starter"
+Homepage = "https://github.com/texasmesh/openhop-plugin-starter"
 
 [project.scripts]
 openhop-starter-example = "starter_example.main:main"
@@ -37,7 +37,7 @@ include = ["starter_example*"]
 
 # Read by scripts/catalogue_entry.py for the openHop plugin catalogue entry.
 [tool.openhop-starter]
-repository = "zfouts/openhop-plugin-starter"
+repository = "texasmesh/openhop-plugin-starter"
 category = "utility"
 tags = ["example", "starter"]
 logo = "ui/icon.png"
