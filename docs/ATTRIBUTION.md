@@ -48,7 +48,7 @@ Nothing else; no telemetry. The page loads nothing from other sites.
 Starter Example has no Python dependencies: its service uses only the Python
 standard library. The full list of what ships, with versions and licenses, is
 in the SBOM (`sbom.cdx.json`, CycloneDX) attached to each
-[release](https://github.com/zfouts/openhop-plugin-starter/releases) and
+[release](https://github.com/texasmesh/openhop-plugin-starter/releases) and
 summarised on the About tab.
 
 Starter Example runs as a plugin of openHop Repeater
