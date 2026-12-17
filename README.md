@@ -116,6 +116,10 @@ Every push to `main` also refreshes a rolling pre-release named `edge`, built wi
 - [docs/CONTRACT.md](docs/CONTRACT.md): the example plugin's config, commands and runtime file.
 - [docs/SITE.md](docs/SITE.md): publishing your user docs as a wiki with `docs/site.json`.
 
+## Support
+
+If this starter is useful to you, you can [buy me a coffee](https://buymeacoffee.com/zfouts).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
